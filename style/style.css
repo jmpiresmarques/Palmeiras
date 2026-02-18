@@ -1,7 +1,30 @@
 @charset "UTF-8";
 
-*{
-    margin: 0px;
-    padding: 0px;
+header{
+    display: flex;
+    justify-content: center;
+    position: relative;
 }
 
+.navegacao{
+    position: absolute;
+    transform: translate(-5%, 270%);
+    width: 400px;
+}
+
+.lista_pages{
+    display: flex;
+    list-style: none;
+    justify-content: space-around;
+}
+
+.links_pages{
+    font-size: 25px;
+    text-decoration: none;
+    color: white;
+}
+
+.links_pages:hover{
+    text-shadow: 10px 10px 10px rgb(3, 255, 3);
+    color: rgb(59, 255, 59);
+}
