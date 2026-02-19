@@ -6,7 +6,7 @@
 
 :root{
     --font-principal: "Bungee", sans-serif;
-    --font_secundaria:  font-family: "Roboto Condensed", sans-serif;
+    --font_secundaria:  "Roboto Condensed", sans-serif;
 }
 
 /* CONFIGURAÇÕES GERAIS */
@@ -15,7 +15,7 @@
     padding: 0px;
 }
 
-
+/* CABEÇALHO */
 header{
     display: flex;
     align-items: center;
@@ -59,7 +59,83 @@ ul > .links_pages{
     background-image: url('../img/banner-principal.jpg');
     background-repeat: no-repeat;
     background-size: cover;
-    height: 400px;
+    height: 600px;
     width: 100%;
 }
 
+/* CONTEUDO PRINCIPAL */
+main{
+    margin-top: 50px;
+}
+
+main > .cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+section > .card1{
+    justify-content: center;
+    border: 2px solid black;
+    border-radius: 15px;
+    width: 500px;
+    height: 600px;
+    box-shadow: 15px 15px 15px black;
+}
+
+.titulos{
+    display: flex;
+    justify-content: center;
+    font-family: var(--font-principal);
+    color: white;
+    text-shadow: 3px 3px 3px black;
+    margin: 20px;
+    text-align: center;
+}
+
+.paragrafos{
+    color: antiquewhite;
+    text-align: center;
+    margin: 15px;
+    font-size: 18px;
+    font-family: var(--font_secundaria);
+}
+
+.card2{
+    border: 2px solid black;
+    border-radius: 15px;
+    height: 600px;
+    width: 1200px;
+    box-shadow: 15px 15px 15px;
+}
+
+/* RODAPÉ */
+.rodape{
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    width: auto;
+    background-color: rgba(0, 0, 0, 0.829);
+    margin-top: 35px;
+    align-items: center;
+}
+
+.obs_rodape{
+    text-align: center;
+    font-size: 1em;
+    font-family: var(--font_secundaria);
+    color: white;
+}
+
+#link_rodape{
+    text-decoration: none;
+    color: white;
+    transition: .5s;
+}
+
+#link_rodape:hover{
+    color: green;
+    font-size: 20px;
+    text-decoration: underline;
+}
