@@ -1,35 +1,65 @@
 @charset "UTF-8";
 
+/* FONTES */
+@import url('https://fonts.googleapis.com/css2?family=Bungee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --font-principal: "Bungee", sans-serif;
+    --font_secundaria:  font-family: "Roboto Condensed", sans-serif;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+
 header{
     display: flex;
-    justify-content: center;
-    position: relative;
+    align-items: center;
+    width: auto;
+    height: 150px;
 }
 
-.navegacao{
-    position: absolute;
-    transform: translate(-5%, 270%);
-    width: 400px;
+header > #img_escudo{
+    margin-left: 50px;
 }
 
-.lista_pages{
+header > #menu{
+    margin-left: auto;
+    margin-right: 50px;
+    cursor: pointer;
+}
+
+nav{
+    margin: 50px;
+}
+
+nav > .list_pages_links{
     display: flex;
+    gap: 25px;
     list-style: none;
-    justify-content: space-around;
 }
 
-.links_pages{
-    font-size: 25px;
+ul > .links_pages{
+    font-size: 20px;
+    font-family: var(--font-principal);
     text-decoration: none;
     color: white;
 }
 
 .links_pages:hover{
-    text-shadow: 10px 10px 10px rgb(3, 255, 3);
-    color: rgb(59, 255, 59);
+    color: rgb(49, 252, 49);
+    text-shadow: 5px 5px 5px rgba(18, 151, 18, 0.74);
 }
 
-.menu{
-    position: absolute;
-    
+.banner_principal{
+    background-image: url('../img/banner-principal.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: 100%;
 }
+
